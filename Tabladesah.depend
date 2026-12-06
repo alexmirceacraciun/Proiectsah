@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1796558974 source:c:\users\alexm\desktop\informatica\tabladesah\main.cpp
+	<iostream>
+	"tabla.hpp"
+	"joc.hpp"
+
+1796554736 c:\users\alexm\desktop\informatica\tabladesah\tabla.hpp
+	"piesa.hpp"
+
+1796558805 source:c:\users\alexm\desktop\informatica\tabladesah\tabla.cpp
+	<iostream>
+	"piese.hpp"
+	"tabla.hpp"
+
+1796559106 source:c:\users\alexm\desktop\informatica\tabladesah\joc.cpp
+	"joc.hpp"
+
+1796559157 c:\users\alexm\desktop\informatica\tabladesah\joc.hpp
+	"tabla.hpp"
+
+1796554708 c:\users\alexm\desktop\informatica\tabladesah\piesa.hpp
+
+1796558335 source:c:\users\alexm\desktop\informatica\tabladesah\piesa.cpp
+	<iostream>
+	"piesa.hpp"
+
+1796558360 source:c:\users\alexm\desktop\informatica\tabladesah\piese.cpp
+	<iostream>
+	"piese.hpp"
+
+1796554279 c:\users\alexm\desktop\informatica\tabladesah\piese.hpp
+	"piesa.hpp"
+
