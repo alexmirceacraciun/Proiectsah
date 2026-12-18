@@ -2,45 +2,47 @@
 using namespace std;
 
 #include "piese.hpp"
-Pion::Pion(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana){
+#include "tabla.hpp"
 
+Pion::Pion(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana) {
+    
 }
-char Pion::litera(){
+char Pion::litera() {
     return 'P';
 }
 
 
-Rege::Rege(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana){
+
+Rege::Rege(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana) {
 
 }
-char Rege::litera(){
+char Rege::litera() {
     return 'K';
 }
-Regina::Regina(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana){
+
+Regina::Regina(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana) {
 
 }
-char Regina::litera(){
+char Regina::litera() {
     return 'Q';
 }
 
-Turn::Turn(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana){
+Turn::Turn(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana) {
 }
-char Turn::litera(){
+char Turn::litera() {
     return 'R';
 }
 
-Nebun::Nebun(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana){
+Nebun::Nebun(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana) {
 }
-char Nebun::litera(){
+char Nebun::litera() {
     return 'B';
 }
 
 
-Cal::Cal(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana){
+Cal::Cal(bool alba, int linie, int coloana) : Piesa(alba, linie, coloana) {
 
 }
-char Cal::litera(){
+char Cal::litera() {
     return 'N';
 }
-
-

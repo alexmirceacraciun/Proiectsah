@@ -11,9 +11,9 @@ private:
         void aranjeazaInitial();
         void goleste();
         void adaugaPiesa(Piesa* piesa);
+        void stergePiesa(Piesa* piesa);
         Piesa* getPiesa(int linie, int coloana);
-
-
-
+        Piesa* getMatrice();
+        Pozitii pozitiiValide(Piesa* piesa);
 };
 #endif

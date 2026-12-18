@@ -2,7 +2,7 @@
 #define JOC_HPP_INCLUDED
 #include "tabla.hpp"
 
-class Joc{
+class Joc {
 private:
     Tabla tabla;
     bool terminat;
